@@ -1,0 +1,9 @@
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.sql
+node_modules/
+vendor/
+storage/logs/*
